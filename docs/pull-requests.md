@@ -23,6 +23,14 @@ Examples
 3. Giving proper credit to other developers' work.
 4. Being honest about project progress and technical limitations.
 
+## Responsibilities of Software Engineers
+
+Software engineers should:
+- Respect users' privacy.
+- Avoid plagiarism.
+- Report security vulnerabilities.
+- Be honest with clients and colleagues.
+
 Conclusion
 
 Code of ethics and professional conduct help software engineers build trust, protect society, and maintain high professional standards.
