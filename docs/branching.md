@@ -17,4 +17,10 @@ Before committing, a professional checks what will be committed:
 
 ```bash
 git status
+## Summary example
+
+For example, a student graduates from an accredited software engineering program, so employers can trust the quality of the student's education. After graduation, the student works as a professional engineer: testing carefully, telling the truth about problems, and taking responsibility for the software.
+
+
+
 ```
