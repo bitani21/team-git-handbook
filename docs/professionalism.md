@@ -31,3 +31,6 @@ This command shows the current state of the working directory and identifies mod
 `git log --oneline`
 
 This command displays the project's commit history in a short format, helping developers track changes and maintain project records.
+## 6. Difference Between Accreditation and Certification
+
+Accreditation evaluates the quality and standards of an educational institution or academic program, while certification recognizes that an individual has demonstrated specific professional knowledge or skills. Both help promote quality and confidence in the software engineering profession.
