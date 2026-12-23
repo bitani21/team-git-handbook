@@ -27,3 +27,7 @@ This command shows the current state of the working directory and identifies mod
 Example 2:
 git log --oneline
 This command displays the project's commit history in a short format, helping developers track changes.
+
+## 6. Responsible Use of Software
+
+Software should be developed and used responsibly to protect people, society, and the environment. Developers should consider data privacy, cybersecurity, accessibility, and energy efficiency. Organizations should also ensure that software systems are tested regularly to reduce risks and prevent harm to users
