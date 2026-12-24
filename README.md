@@ -1,4 +1,8 @@
 # team-git-handbook
+
 A shared team handbook for Software Engineering Professional Practice - edited on main.
 
--Natoli
+## Team Members
+
+- Natoli
+- Meron Getnet – Maintainer, P1
