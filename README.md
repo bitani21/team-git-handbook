@@ -4,6 +4,7 @@ A shared team handbook for Software Engineering Professional Practice.
 
 ## Team Members
 
+- Natoli - Contributor, p3 Professionalism and Accreditation
 - Marsinan Mekonen - Contributor, p4 Software Certification and Licensing
 - Meti Girma - Contributor, p5 Code of Ethics and Professional Conduct
 - Mersen Tolesa - Contributor, p3 Professionalism and Accreditation
